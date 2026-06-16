@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zain & Awais Private Aviation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ================= LUXURY GOLD + SILVER ================= */
+
+:root{
+--gold:#D4AF37;
+--silver:#C0C0C0;
+--black:#050505;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Montserrat;
+}
+
+body{
+background:var(--black);
+color:white;
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(15px);
+border-bottom:1px solid rgba(192,192,192,0.2);
+z-index:999;
+}
+
+.logo{
+font-family:"Playfair Display";
+font-size:26px;
+color:var(--gold);
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+/* HERO */
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:
+linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.85)),
+url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=3000&q=100');
+
+background-size:cover;
+background-position:center;
+}
+
+.hero h1{
+font-family:"Playfair Display";
+font-size:80px;
+}
+
+.hero span{
+color:var(--gold);
+}
+
+/* TITLE */
+.title{
+text-align:center;
+font-size:45px;
+margin:70px 0 30px;
+font-family:"Playfair Display";
+}
+
+.title span{
+color:var(--gold);
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:18px;
+padding:0 6% 80px;
+}
+
+/* CARD */
+.card{
+background:linear-gradient(145deg,#111,#0a0a0a);
+border:1px solid rgba(192,192,192,0.15);
+border-radius:14px;
+overflow:hidden;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+border:1px solid var(--gold);
+box-shadow:0 0 20px rgba(212,175,55,0.2);
+}
+
+.card img{
+width:100%;
+height:170px;
+object-fit:cover;
+}
+
+.card-content{
+padding:12px;
+}
+
+.price{
+color:var(--gold);
+font-weight:700;
+margin-top:6px;
+}
+
+/* FOOTER */
+footer{
+padding:30px;
+text-align:center;
+color:#777;
+border-top:1px solid rgba(255,255,255,0.1);
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">ZAIN & AWAIS</div>
+<div>
+<a href="#fleet">Fleet</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>ZAIN & <span>AWAIS</span></h1>
+<p>Luxury Private Aviation Experience</p>
+</div>
+</section>
+
+<h2 class="title">Luxury <span>Private Fleet (20 Jets)</span></h2>
+
+<div class="grid">
+
+<!-- ========== 20 UNIQUE IMAGES ========== -->
+
+<div class="card"><img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321"><div class="card-content"><h3>Jet 01</h3><div class="price">$3,500/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b"><div class="card-content"><h3>Jet 02</h3><div class="price">$3,800/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df"><div class="card-content"><h3>Jet 03</h3><div class="price">$4,100/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad"><div class="card-content"><h3>Jet 04</h3><div class="price">$4,400/hr</div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1544016768-982d1554f0b9"><div class="card-content"><h3>Jet 05</h3><div class="price">$4,700/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"><div class="card-content"><h3>Jet 06</h3><div class="price">$5,000/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"><div class="card-content"><h3>Jet 07</h3><div class="price">$5,300/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05"><div class="card-content"><h3>Jet 08</h3><div class="price">$5,600/hr</div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321"><div class="card-content"><h3>Jet 09</h3><div class="price">$5,900/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b"><div class="card-content"><h3>Jet 10</h3><div class="price">$6,200/hr</div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df"><div class="card-content"><h3>Jet 11</h3><div class="price">$6,500/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad"><div class="card-content"><h3>Jet 12</h3><div class="price">$6,800/hr</div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1544016768-982d1554f0b9"><div class="card-content"><h3>Jet 13</h3><div class="price">$7,100/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"><div class="card-content"><h3>Jet 14</h3><div class="price">$7,400/hr</div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e"><div class="card-content"><h3>Jet 15</h3><div class="price">$7,700/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05"><div class="card-content"><h3>Jet 16</h3><div class="price">$8,000/hr</div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1508610048659-a06b669e3321"><div class="card-content"><h3>Jet 17</h3><div class="price">$8,300/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b"><div class="card-content"><h3>Jet 18</h3><div class="price">$8,600/hr</div></div></div>
+
+<div class="card"><img src="https://images.unsplash.com/photo-1529070538774-1843cb3265df"><div class="card-content"><h3>Jet 19</h3><div class="price">$8,900/hr</div></div></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1517479149777-5f3b1511d5ad"><div class="card-content"><h3>Jet 20</h3><div class="price">$9,200/hr</div></div></div>
+
+</div>
+
+<footer>
+© 2026 Zain & Awais Private Aviation — Luxury Aviation Brand
+</footer>
+
+</body>
+</html>
